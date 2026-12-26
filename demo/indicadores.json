@@ -1,0 +1,15 @@
+{
+  "indicadores": {
+    "receita": 151736.0,
+    "lucro_bruto": 58668.0,
+    "margem": 38.66452259187009,
+    "unidades": 675,
+    "ticket_por_linha": 683.4954954954954
+  },
+  "qualidade": {
+    "linhas": 222,
+    "validas": 222,
+    "invalidas": 0,
+    "duplicadas": 2
+  }
+}
