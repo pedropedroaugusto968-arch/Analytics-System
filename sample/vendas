@@ -1,0 +1,223 @@
+data	categoria	produto	quantidade	preco_unitario	custo_unitario
+2026-01-16	Periféricos	Headset	3	235	147
+2026-01-07	Acessórios	Suporte	1	72	34
+2026-01-09	Hardware	Teclado	5	150	86
+2026-01-09	Acessórios	Suporte	3	72	34
+2026-01-06	Acessórios	Cabo USB	2	32	15
+2026-01-16	Hardware	Monitor	1	780	510
+2026-01-21	Periféricos	Headset	5	235	147
+2026-01-03	Periféricos	Headset	5	235	147
+2026-01-25	Acessórios	Cabo USB	4	32	15
+2026-01-02	Periféricos	Headset	4	235	147
+2026-01-01	Acessórios	Suporte	4	72	34
+2026-01-05	Acessórios	Suporte	5	72	34
+2026-01-20	Acessórios	Suporte	2	72	34
+2026-02-27	Periféricos	Headset	5	235	147
+2026-02-04	Hardware	Monitor	4	780	510
+2026-02-24	Acessórios	Suporte	1	72	34
+2026-02-17	Periféricos	Headset	1	235	147
+2026-02-15	Hardware	Monitor	2	780	510
+2026-02-18	Acessórios	Suporte	1	72	34
+2026-02-21	Hardware	Monitor	1	780	510
+2026-02-25	Acessórios	Cabo USB	2	32	15
+2026-02-19	Acessórios	Suporte	5	72	34
+2026-02-03	Acessórios	Cabo USB	3	32	15
+2026-02-28	Acessórios	Cabo USB	4	32	15
+2026-02-01	Acessórios	Suporte	3	72	34
+2026-02-26	Hardware	Monitor	3	780	510
+2026-02-16	Hardware	Monitor	3	780	510
+2026-03-02	Periféricos	Mouse	5	110	55
+2026-03-06	Hardware	Monitor	2	780	510
+2026-03-16	Periféricos	Headset	5	235	147
+2026-03-11	Hardware	Teclado	3	150	86
+2026-03-13	Hardware	Teclado	3	150	86
+2026-03-04	Periféricos	Headset	3	235	147
+2026-03-26	Acessórios	Suporte	5	72	34
+2026-03-23	Periféricos	Headset	1	235	147
+2026-03-15	Acessórios	Suporte	4	72	34
+2026-03-17	Acessórios	Suporte	1	72	34
+2026-03-01	Periféricos	Mouse	3	110	55
+2026-03-25	Hardware	Monitor	4	780	510
+2026-03-18	Periféricos	Mouse	1	110	55
+2026-03-19	Hardware	Teclado	1	150	86
+2026-03-26	Acessórios	Suporte	2	72	34
+2026-04-23	Acessórios	Suporte	5	72	34
+2026-04-02	Hardware	Teclado	5	150	86
+2026-04-14	Acessórios	Cabo USB	4	32	15
+2026-04-01	Periféricos	Headset	2	235	147
+2026-04-24	Acessórios	Suporte	1	72	34
+2026-04-07	Periféricos	Mouse	2	110	55
+2026-04-07	Acessórios	Cabo USB	3	32	15
+2026-04-27	Acessórios	Cabo USB	1	32	15
+2026-04-02	Acessórios	Suporte	2	72	34
+2026-04-28	Hardware	Teclado	1	150	86
+2026-04-08	Acessórios	Suporte	2	72	34
+2026-04-20	Acessórios	Cabo USB	4	32	15
+2026-04-08	Hardware	Teclado	5	150	86
+2026-04-28	Acessórios	Suporte	3	72	34
+2026-04-22	Hardware	Teclado	4	150	86
+2026-04-10	Hardware	Monitor	5	780	510
+2026-05-07	Acessórios	Cabo USB	4	32	15
+2026-05-22	Acessórios	Suporte	2	72	34
+2026-05-27	Periféricos	Mouse	2	110	55
+2026-05-23	Periféricos	Headset	3	235	147
+2026-05-23	Periféricos	Mouse	1	110	55
+2026-05-04	Hardware	Monitor	4	780	510
+2026-05-20	Periféricos	Mouse	5	110	55
+2026-05-03	Periféricos	Headset	2	235	147
+2026-05-11	Acessórios	Cabo USB	3	32	15
+2026-05-05	Hardware	Teclado	1	150	86
+2026-05-03	Acessórios	Cabo USB	3	32	15
+2026-05-06	Hardware	Monitor	5	780	510
+2026-05-23	Periféricos	Headset	1	235	147
+2026-05-15	Hardware	Monitor	1	780	510
+2026-05-20	Periféricos	Mouse	5	110	55
+2026-05-20	Acessórios	Cabo USB	1	32	15
+2026-05-09	Hardware	Monitor	5	780	510
+2026-06-04	Hardware	Monitor	5	780	510
+2026-06-18	Periféricos	Mouse	4	110	55
+2026-06-11	Acessórios	Suporte	5	72	34
+2026-06-13	Hardware	Monitor	2	780	510
+2026-06-01	Hardware	Monitor	3	780	510
+2026-06-17	Hardware	Monitor	2	780	510
+2026-06-11	Periféricos	Headset	4	235	147
+2026-06-11	Acessórios	Cabo USB	1	32	15
+2026-06-20	Hardware	Monitor	1	780	510
+2026-06-25	Periféricos	Mouse	1	110	55
+2026-06-26	Periféricos	Headset	2	235	147
+2026-06-27	Hardware	Teclado	5	150	86
+2026-06-18	Acessórios	Cabo USB	1	32	15
+2026-06-04	Acessórios	Cabo USB	2	32	15
+2026-06-22	Acessórios	Suporte	5	72	34
+2026-06-23	Acessórios	Cabo USB	3	32	15
+2026-06-17	Periféricos	Headset	5	235	147
+2026-06-27	Acessórios	Cabo USB	3	32	15
+2026-07-03	Periféricos	Mouse	4	110	55
+2026-07-12	Acessórios	Suporte	4	72	34
+2026-07-26	Acessórios	Suporte	4	72	34
+2026-07-20	Hardware	Monitor	2	780	510
+2026-07-24	Periféricos	Mouse	5	110	55
+2026-07-08	Periféricos	Mouse	2	110	55
+2026-07-12	Periféricos	Headset	1	235	147
+2026-07-23	Acessórios	Suporte	3	72	34
+2026-07-06	Periféricos	Headset	4	235	147
+2026-07-09	Acessórios	Cabo USB	4	32	15
+2026-07-01	Acessórios	Suporte	2	72	34
+2026-07-17	Hardware	Teclado	4	150	86
+2026-07-02	Periféricos	Mouse	1	110	55
+2026-07-28	Acessórios	Cabo USB	2	32	15
+2026-07-04	Acessórios	Suporte	1	72	34
+2026-07-25	Hardware	Monitor	2	780	510
+2026-07-18	Acessórios	Suporte	5	72	34
+2026-07-20	Acessórios	Cabo USB	3	32	15
+2026-07-18	Acessórios	Suporte	1	72	34
+2026-08-21	Hardware	Monitor	1	780	510
+2026-08-24	Acessórios	Cabo USB	1	32	15
+2026-08-25	Hardware	Teclado	2	150	86
+2026-08-11	Periféricos	Mouse	2	110	55
+2026-08-24	Hardware	Teclado	1	150	86
+2026-08-08	Periféricos	Headset	1	235	147
+2026-08-09	Periféricos	Mouse	4	110	55
+2026-08-24	Acessórios	Suporte	1	72	34
+2026-08-21	Acessórios	Cabo USB	1	32	15
+2026-08-01	Periféricos	Mouse	3	110	55
+2026-08-22	Acessórios	Suporte	1	72	34
+2026-08-06	Hardware	Teclado	5	150	86
+2026-08-06	Hardware	Monitor	1	780	510
+2026-08-10	Periféricos	Mouse	4	110	55
+2026-08-24	Periféricos	Headset	1	235	147
+2026-08-23	Acessórios	Suporte	5	72	34
+2026-08-16	Hardware	Teclado	2	150	86
+2026-08-15	Acessórios	Suporte	3	72	34
+2026-08-24	Acessórios	Suporte	2	72	34
+2026-08-11	Periféricos	Mouse	3	110	55
+2026-09-25	Hardware	Monitor	4	780	510
+2026-09-15	Periféricos	Mouse	5	110	55
+2026-09-03	Hardware	Monitor	4	780	510
+2026-09-14	Periféricos	Headset	4	235	147
+2026-09-22	Periféricos	Headset	5	235	147
+2026-09-11	Acessórios	Cabo USB	4	32	15
+2026-09-28	Acessórios	Cabo USB	2	32	15
+2026-09-04	Hardware	Teclado	2	150	86
+2026-09-14	Periféricos	Headset	2	235	147
+2026-09-05	Periféricos	Headset	3	235	147
+2026-09-17	Acessórios	Cabo USB	4	32	15
+2026-09-24	Acessórios	Suporte	2	72	34
+2026-09-11	Acessórios	Suporte	1	72	34
+2026-09-28	Hardware	Teclado	1	150	86
+2026-09-06	Acessórios	Cabo USB	4	32	15
+2026-09-17	Hardware	Teclado	5	150	86
+2026-09-28	Hardware	Teclado	1	150	86
+2026-09-21	Periféricos	Headset	2	235	147
+2026-09-17	Acessórios	Suporte	4	72	34
+2026-09-10	Hardware	Teclado	4	150	86
+2026-09-28	Hardware	Teclado	4	150	86
+2026-10-23	Periféricos	Mouse	4	110	55
+2026-10-13	Periféricos	Mouse	5	110	55
+2026-10-11	Acessórios	Cabo USB	3	32	15
+2026-10-08	Periféricos	Mouse	1	110	55
+2026-10-09	Periféricos	Headset	1	235	147
+2026-10-20	Periféricos	Headset	4	235	147
+2026-10-14	Hardware	Teclado	2	150	86
+2026-10-17	Periféricos	Headset	4	235	147
+2026-10-08	Hardware	Teclado	5	150	86
+2026-10-28	Acessórios	Cabo USB	5	32	15
+2026-10-17	Hardware	Teclado	5	150	86
+2026-10-07	Acessórios	Suporte	5	72	34
+2026-10-05	Hardware	Monitor	5	780	510
+2026-10-16	Periféricos	Headset	2	235	147
+2026-10-25	Hardware	Teclado	4	150	86
+2026-10-15	Periféricos	Mouse	4	110	55
+2026-10-03	Hardware	Monitor	5	780	510
+2026-10-06	Acessórios	Cabo USB	2	32	15
+2026-10-16	Periféricos	Headset	3	235	147
+2026-10-10	Hardware	Monitor	4	780	510
+2026-10-17	Periféricos	Mouse	4	110	55
+2026-10-16	Hardware	Teclado	4	150	86
+2026-11-19	Acessórios	Cabo USB	2	32	15
+2026-11-10	Hardware	Teclado	3	150	86
+2026-11-17	Periféricos	Headset	5	235	147
+2026-11-23	Hardware	Monitor	1	780	510
+2026-11-27	Hardware	Teclado	1	150	86
+2026-11-15	Acessórios	Suporte	4	72	34
+2026-11-18	Periféricos	Mouse	4	110	55
+2026-11-08	Acessórios	Cabo USB	4	32	15
+2026-11-22	Hardware	Monitor	3	780	510
+2026-11-23	Hardware	Teclado	4	150	86
+2026-11-09	Periféricos	Headset	4	235	147
+2026-11-23	Acessórios	Cabo USB	1	32	15
+2026-11-02	Periféricos	Mouse	5	110	55
+2026-11-16	Periféricos	Headset	1	235	147
+2026-11-03	Acessórios	Cabo USB	3	32	15
+2026-11-06	Hardware	Monitor	3	780	510
+2026-11-24	Periféricos	Mouse	4	110	55
+2026-11-27	Periféricos	Mouse	5	110	55
+2026-11-15	Periféricos	Mouse	4	110	55
+2026-11-13	Periféricos	Headset	4	235	147
+2026-11-27	Periféricos	Headset	5	235	147
+2026-11-23	Periféricos	Mouse	1	110	55
+2026-11-21	Acessórios	Cabo USB	2	32	15
+2026-12-28	Acessórios	Cabo USB	1	32	15
+2026-12-07	Acessórios	Cabo USB	5	32	15
+2026-12-19	Hardware	Teclado	4	150	86
+2026-12-11	Periféricos	Mouse	1	110	55
+2026-12-09	Periféricos	Mouse	5	110	55
+2026-12-21	Periféricos	Headset	3	235	147
+2026-12-16	Periféricos	Mouse	3	110	55
+2026-12-28	Hardware	Monitor	4	780	510
+2026-12-04	Periféricos	Headset	3	235	147
+2026-12-07	Hardware	Monitor	4	780	510
+2026-12-03	Hardware	Monitor	4	780	510
+2026-12-08	Hardware	Teclado	1	150	86
+2026-12-11	Periféricos	Headset	4	235	147
+2026-12-02	Hardware	Teclado	4	150	86
+2026-12-04	Hardware	Monitor	4	780	510
+2026-12-02	Acessórios	Cabo USB	1	32	15
+2026-12-14	Hardware	Monitor	3	780	510
+2026-12-17	Acessórios	Cabo USB	4	32	15
+2026-12-22	Acessórios	Cabo USB	5	32	15
+2026-12-01	Periféricos	Headset	5	235	147
+2026-12-27	Acessórios	Cabo USB	1	32	15
+2026-12-22	Acessórios	Suporte	5	72	34
+2026-12-01	Acessórios	Cabo USB	4	32	15
+2026-12-22	Acessórios	Suporte	2	72	34
